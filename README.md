@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/yhcb21/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0055-jump-game](https://github.com/yhcb21/DSA/tree/master/0055-jump-game) |
 | [0084-largest-rectangle-in-histogram](https://github.com/yhcb21/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0169-majority-element](https://github.com/yhcb21/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/yhcb21/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/yhcb21/DSA/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/yhcb21/DSA/tree/master/0283-move-zeroes) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/yhcb21/DSA/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/yhcb21/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/yhcb21/DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/yhcb21/DSA/tree/master/0169-majority-element) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/yhcb21/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/yhcb21/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/yhcb21/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/yhcb21/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/yhcb21/DSA/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/yhcb21/DSA/tree/master/0191-number-of-1-bits) |
 ## String
 |  |
@@ -198,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/yhcb21/DSA/tree/master/0169-majority-element) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/yhcb21/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/yhcb21/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/yhcb21/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -225,4 +229,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/yhcb21/DSA/tree/master/0319-bulb-switcher) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/yhcb21/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/yhcb21/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
